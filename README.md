@@ -2,6 +2,8 @@
 
 A mesh manipulation program based on Wings3D, rewritten in C++.
 
+![Screenshot](/MeshEdge/meshedge.png)
+
 ## What is MeshEdge?
 
 MeshEdge is a C++ port of Wings3D, originally written in Erlang. It is based on Wings3D version 0.8, so don't expect all the original functionality to be available. The code may also contain bugs, imperfections, and areas that need further improvement.
